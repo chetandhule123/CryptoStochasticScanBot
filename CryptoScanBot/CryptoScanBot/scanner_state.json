@@ -1,0 +1,21 @@
+{
+  "signal_history": [
+    {
+      "timeframe": "30m",
+      "signal": "BULLISH CROSSOVER",
+      "current_price": 123885.34375,
+      "timestamp": "2025-10-06T06:33:00.708274",
+      "k_value": 24.64743828069143,
+      "d_value": 11.607276021271934
+    }
+  ],
+  "last_signals": {
+    "30m_bullish": "2025-10-06T06:33:00.642987"
+  },
+  "last_scan_time": "2025-10-06T06:36:01.280370",
+  "last_sr_alert_time": null,
+  "scanner_started": "2025-10-06T05:59:33.836784",
+  "total_scans": 0,
+  "successful_scans": 0,
+  "telegram_messages_sent": 0
+}
